@@ -110,7 +110,7 @@ def add_kicker(slide, x, y, text, color=TEAL):
     add_text(slide, x, y, Inches(6), Inches(0.35), text.upper(), 13, color, bold=True)
 
 
-TOTAL_SLIDES = 26
+TOTAL_SLIDES = 27
 counter = {"n": 0}
 
 
@@ -140,7 +140,7 @@ agenda = [
     ("Module 0", "Foundations", "Claude · Perplexity · Miro"),
     ("Module 0.5", "MCP Connectors", "Atlassian · Rovo · Figma · GitHub"),
     ("Module 0.75", "Builder Layer", "Cursor · VS Code · Copilot · Claude Code · Vercel"),
-    ("Phases 1–6", "Phase-by-Phase Application", "Discover → Define → Design → Deliver → Drive → Retire"),
+    ("Phases 1–7", "Phase-by-Phase Application", "Discover → Define → Design → Deliver → Drive → Measure → Retire"),
     ("Teaching Note", "Cursor vs. Claude Code", "Choosing the right build tool for the moment"),
 ]
 y = Inches(1.95)
@@ -351,7 +351,7 @@ tool_slide(
 )
 
 # ================= PHASE-BY-PHASE =================
-section_slide("Phases 1–6", "Phase-by-Phase Application", "Mapping the full toolkit onto the product lifecycle a PM already runs")
+section_slide("Phases 1–7", "Phase-by-Phase Application", "Mapping the full toolkit onto the product lifecycle a PM already runs")
 
 phase_slide(1, "Discover", [
     ("Perplexity", "Cited competitive and market research"),
@@ -387,7 +387,14 @@ phase_slide(5, "Drive", [
     ("Rovo", "Status summary of release-related tickets"),
 ], example="“Summarize the status of all tickets linked to the v2.3 release.”")
 
-phase_slide(6, "Retire", [
+phase_slide(6, "Measure", [
+    ("Claude", "Interpreting exported analytics/dashboard data and summarizing how the launch is performing"),
+    ("Perplexity", "Benchmarking launch metrics against publicly reported industry or competitor numbers"),
+    ("Rovo", "Turning monitoring findings into tracked Jira follow-ups; ticket volume on a release as a stability signal"),
+], example="“Here's a CSV export of week-1 signup and activation numbers — tell me what's trending well and what "
+           "needs attention.”")
+
+phase_slide(7, "Retire", [
     ("Claude", "Writing deprecation/migration communications"),
     ("Rovo", "Closing related tickets and linking documentation"),
 ], example="“Close all tickets related to the legacy reporting tool and link the deprecation notice.”")
